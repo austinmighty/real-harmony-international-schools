@@ -1,2 +1,2 @@
-# real-harmony-international-schools
+# real-harmony
 Rea; Harmony International Schools is a primary and secondary school located in Nigeria.
